@@ -23,14 +23,13 @@ public class Main {
         if (b == 0) return 0;
         return a / b;
     }
-<<<<<<< HEAD
+
 
     public static int mod(int a, int b) {
         if ( b == 0 ) return 0;
         return a % b;
 
-=======
->>>>>>> b0cc7fe (chore(ch1): add method div)
+
 }
 
 
