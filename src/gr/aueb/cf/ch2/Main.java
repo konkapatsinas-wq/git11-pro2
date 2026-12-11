@@ -19,7 +19,8 @@ public class Main {
         return a * b;
     }    
 
-    public static int mod(int a, int b)
+    public static int mod(int a, int b) {
       if (b == 0) return 0;
       return a % b;
+    }
 }
